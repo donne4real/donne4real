@@ -5,7 +5,7 @@
 I'm a BI Architect moving into AI engineering. I build systems that do real inference work,
 and I measure them against gates defined *before* I start building.
 
-🌐 **Portfolio:** https://leye-ajibola.netlify.app
+🌐 **Portfolio:** https://leyeajibola.com
 📫 **Email:** leyeajibola@gmail.com
 💼 **LinkedIn:** https://www.linkedin.com/in/donne4real
 
@@ -72,15 +72,19 @@ public decision log.
 
 | Project | What it is | Link |
 |---|---|---|
-| **Bible in African Languages** | Bible reader that works with no internet connection, 22 translations, 45 tests | [bible-app.leyesapps.workers.dev](https://bible-app.leyesapps.workers.dev) |
+| **MarketSage Unified** | 45 investing models across stocks, ETFs, mutual funds & 100-baggers + technicals, DCF/DRIP, risk & SEC 10-K AI | [marketsage.streamlit.app](https://marketsage.streamlit.app/) |
+| **Bible in African Languages** | Bible reader that works with no internet connection, 22 translations, 45 tests | [bible.leyesapps.com](https://bible.leyesapps.com) |
 | **Bible in African Languages — Google Play** | Published Android app, 50+ downloads. No data collected, nothing shared | [com.wordupafrica.biblereader](https://play.google.com/store/apps/details?id=com.wordupafrica.biblereader) |
-| **NGX Tracker** | ~146 Nigerian Exchange stocks, tracked live | [ngx-tracker.pages.dev](https://ngx-tracker.pages.dev) |
-| **Cert Mastery** | 300 questions each for AWS, Security+, CISSP, PMP, NCE, NCMHCE — the first three are the ones I'm certifying on | [cert-mastery.netlify.app](https://cert-mastery.netlify.app) |
-| **Powerball Predictor** | Looks through 296 past lottery draws for patterns — hot numbers, 'due' numbers and pairs | [powerball-predictor.netlify.app](https://powerball-predictor.netlify.app) |
+| **NGX Tracker** | ~146 Nigerian Exchange stocks, tracked live | [ngx.leyesapps.com](https://ngx.leyesapps.com) |
+| **Naija News Digest** | Daily automated Nigerian news digest with deduplication, LLM summaries, search & RSS | [news.leyesapps.com](https://news.leyesapps.com) |
+| **Cert Mastery** | 300 questions each for AWS, Security+, CISSP, PMP, NCE, NCMHCE — the first three are the ones I'm certifying on | [certs.leyesapps.com](https://certs.leyesapps.com) |
+| **Powerball Predictor** | Looks through 296 past lottery draws for patterns — hot numbers, 'due' numbers and pairs | [powerball.leyesapps.com](https://powerball.leyesapps.com) |
 | **Exam Prep NG** | WAEC / NECO / JAMB practice questions across 12 subjects, checked automatically before every publish | [donne4real.github.io/exam-prep-ng](https://donne4real.github.io/exam-prep-ng/) |
 | **PocketOffice** | Writer, Calc, Impress, text editor and PDF tools in a browser | [donne4real.github.io/PocketOffice](https://donne4real.github.io/PocketOffice/) |
-| **Vocabulary App** | Vocabulary practice on a schedule that makes words stick | [build-my-vocab.netlify.app](https://build-my-vocab.netlify.app) |
-| **Nia The Investigator** | Interactive investigation experience | [niatheinvestigator.netlify.app](https://niatheinvestigator.netlify.app) |
+| **Vocabulary App** | Vocabulary practice on a schedule that makes words stick | [vocab.leyesapps.com](https://vocab.leyesapps.com) |
+| **Bible Verse Detector** | Identifies and displays Bible verses from images and text | [verses.leyesapps.com](https://verses.leyesapps.com) |
+| **Sermon Listener** | Live sermon transcription, automatic Bible verse detection & AI summaries | [sermons.leyesapps.com](https://sermons.leyesapps.com) |
+| **Nia The Investigator** | Interactive investigation experience | [nia.leyesapps.com](https://nia.leyesapps.com) |
 
 ---
 
@@ -91,13 +95,14 @@ public decision log.
 | [Aso Oke](https://github.com/donne4real/aso-oke) | Speech-to-text and translation for Yoruba, custom model tuning, pass marks set in advance |
 | [DataInsight](https://github.com/donne4real/datainsight) | Offline local-LLM data analyst — 100% on-device, no API key |
 | [Exam Prep NG](https://github.com/donne4real/exam-prep-ng) | Scripted curriculum pipeline generating question banks at scale |
-| [MarketSage](https://github.com/donne4real/MarketSage-Analyzer) | Stock screener across 10 investment philosophies |
+| [MarketSage Unified](https://github.com/donne4real/MarketSage-Unified) | Consolidated 45-model multi-asset investing workbench with SEC EDGAR & multi-LLM synthesis |
 
 ## 🛠 Engineering work
 
 [Bible in African Languages](https://github.com/donne4real/bible-app) · [Cert Mastery](https://github.com/donne4real/cert-mastery) ·
-[NGX Tracker](https://github.com/donne4real/ngx-tracker) · [PocketOffice](https://github.com/donne4real/PocketOffice) ·
-[Powerball Predictor](https://github.com/donne4real/powerball-predictor) · [Vocabulary App](https://github.com/donne4real/vocabulary_app)
+[NGX Tracker](https://github.com/donne4real/ngx-tracker) · [Naija News Digest](https://github.com/donne4real/naija-news) ·
+[PocketOffice](https://github.com/donne4real/PocketOffice) · [Powerball Predictor](https://github.com/donne4real/powerball-predictor) ·
+[Vocabulary App](https://github.com/donne4real/vocabulary_app) · [Sermon Listener](https://github.com/donne4real/sermon-listener)
 
 ---
 
@@ -105,7 +110,7 @@ public decision log.
 
 **AI/ML** — Python · PyTorch · PEFT/LoRA · Hugging Face · Transformers · Gradio · FastAPI · Flask · W&B
 **Frontend** — React · TypeScript · Tailwind · Cloudflare Workers · JavaScript · PWA
-**Data/Infra** — GitHub Actions · Cloudflare Pages · Netlify · R/Shiny · Databricks · SQL
+**Data/Infra** — GitHub Actions · Cloudflare Pages · Cloudflare D1 · R/Shiny · Databricks · SQL
 
 ---
 
