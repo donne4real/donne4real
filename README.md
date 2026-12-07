@@ -85,6 +85,7 @@ public decision log.
 | **Bible Verse Detector** | Identifies and displays Bible verses from images and text | [verses.leyesapps.com](https://verses.leyesapps.com) |
 | **Sermon Listener** | Live sermon transcription, automatic Bible verse detection & AI summaries | [sermons.leyesapps.com](https://sermons.leyesapps.com) |
 | **Nia The Investigator** | Interactive investigation experience | [nia.leyesapps.com](https://nia.leyesapps.com) |
+| **Catalyst Radar** | Reads the day's financial news and SEC filings for the S&P 100, works out what happened and which company it affects, then measures whether the stocks it flagged really moved — and publishes the result even when the result is a null | [catalyst-radar-4g3.pages.dev](https://catalyst-radar-4g3.pages.dev) |
 
 ---
 
@@ -96,13 +97,15 @@ public decision log.
 | [DataInsight](https://github.com/donne4real/datainsight) | Offline local-LLM data analyst — 100% on-device, no API key |
 | [Exam Prep NG](https://github.com/donne4real/exam-prep-ng) | Scripted curriculum pipeline generating question banks at scale |
 | [MarketSage Unified](https://github.com/donne4real/MarketSage-Unified) | Consolidated 45-model multi-asset investing workbench with SEC EDGAR & multi-LLM synthesis |
+| [Catalyst Radar](https://github.com/donne4real/catalyst-radar) | News & SEC filings event system with a published backtest against four baselines, and a null result published as one |
 
 ## 🛠 Engineering work
 
 [Bible in African Languages](https://github.com/donne4real/bible-app) · [Cert Mastery](https://github.com/donne4real/cert-mastery) ·
 [NGX Tracker](https://github.com/donne4real/ngx-tracker) · [Naija News Digest](https://github.com/donne4real/naija-news) ·
 [PocketOffice](https://github.com/donne4real/PocketOffice) · [Powerball Predictor](https://github.com/donne4real/powerball-predictor) ·
-[Vocabulary App](https://github.com/donne4real/vocabulary_app) · [Sermon Listener](https://github.com/donne4real/sermon-listener)
+[Vocabulary App](https://github.com/donne4real/vocabulary_app) · [Sermon Listener](https://github.com/donne4real/sermon-listener) ·
+[Catalyst Radar](https://github.com/donne4real/catalyst-radar)
 
 ---
 
