@@ -85,7 +85,7 @@ public decision log.
 | **Bible Verse Detector** | Identifies and displays Bible verses from images and text | [verses.leyesapps.com](https://verses.leyesapps.com) |
 | **Sermon Listener** | Live sermon transcription, automatic Bible verse detection & AI summaries | [sermons.leyesapps.com](https://sermons.leyesapps.com) |
 | **Nia The Investigator** | Interactive investigation experience | [nia.leyesapps.com](https://nia.leyesapps.com) |
-| **Catalyst Radar** | Reads the day's financial news and SEC filings for the S&P 100, works out what happened and which company it affects, then measures whether the stocks it flagged really moved — and publishes the result even when the result is a null | [catalyst-radar-4g3.pages.dev](https://catalyst-radar-4g3.pages.dev) |
+| **Catalyst Radar** | Reads the day's financial news and SEC filings for the S&P 100, works out what happened and which company it affects, then measures whether the stocks it flagged really moved — and publishes the result even when the result is a null | [radar.leyesapps.com](https://radar.leyesapps.com) |
 
 ---
 
