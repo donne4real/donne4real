@@ -81,6 +81,7 @@ public decision log.
 | **Powerball Predictor** | Looks through 296 past lottery draws for patterns — hot numbers, 'due' numbers and pairs | [powerball.leyesapps.com](https://powerball.leyesapps.com) |
 | **Exam Prep NG** | WAEC / NECO / JAMB practice questions across 12 subjects, checked automatically before every publish | [donne4real.github.io/exam-prep-ng](https://donne4real.github.io/exam-prep-ng/) |
 | **PocketOffice** | Writer, Calc, Impress, text editor and PDF tools in a browser | [donne4real.github.io/PocketOffice](https://donne4real.github.io/PocketOffice/) |
+| **Daily Plan Cockpit** | Daily and weekly plan for deadlines and routines — one file drives it, checkmarks are saved on your device | [plan.leyesapps.com](https://plan.leyesapps.com) |
 | **Vocabulary App** | Vocabulary practice on a schedule that makes words stick | [vocab.leyesapps.com](https://vocab.leyesapps.com) |
 | **Bible Verse Detector** | Identifies and displays Bible verses from images and text | [verses.leyesapps.com](https://verses.leyesapps.com) |
 | **Sermon Listener** | Live sermon transcription, automatic Bible verse detection & AI summaries | [sermons.leyesapps.com](https://sermons.leyesapps.com) |
@@ -105,7 +106,7 @@ public decision log.
 [NGX Tracker](https://github.com/donne4real/ngx-tracker) · [Naija News Digest](https://github.com/donne4real/naija-news) ·
 [PocketOffice](https://github.com/donne4real/PocketOffice) · [Powerball Predictor](https://github.com/donne4real/powerball-predictor) ·
 [Vocabulary App](https://github.com/donne4real/vocabulary_app) · [Sermon Listener](https://github.com/donne4real/sermon-listener) ·
-[Catalyst Radar](https://github.com/donne4real/catalyst-radar)
+[Daily Plan Cockpit](https://github.com/donne4real/daily-plan) · [Catalyst Radar](https://github.com/donne4real/catalyst-radar)
 
 ---
 
