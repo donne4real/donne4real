@@ -43,7 +43,7 @@ that turns typed accents like "ọ̀" into plain letters so text can be compared
 per-dataset licence-audited data pipeline, and a **pre-registered ship gate** (the pass mark
 written down before the work started).
 
-The honest outcome is the interesting one — and it is two failures, not one:
+The honest outcome is the interesting one — in both channels, the model I shipped was not mine:
 
 | Model | FLEURS Yoruba test WER | Note |
 |---|---|---|
@@ -55,16 +55,23 @@ I chose the baseline over my own model, and documented exactly why. It also held
 local speakers (27.7% WER) and on women's voices (32.8%) — FLEURS' Yoruba test split is 100%
 male, so that number did not exist until I measured it.
 
-**The translator failed both of its own gates** and launches with a visible disclaimer rather
-than as a polished feature: BLEU 11.7 / 8.0 against a pre-registered bar of 25 (BLEU is the
-standard 0–100 score for translation accuracy), and a p95 of 7.4s against a 3s limit (p95
-means 95% of requests finish faster than this). A cheap test on Nov 9 ruled out the obvious
-suspect (beam search) and pointed at the 4-bit quantisation instead.
+**Translation went the same way.** I trained a LoRA adapter for MADLAD-400, then measured it
+against two off-the-shelf models and retired it — it added almost nothing. On the project's own
+100 sentences it scored **27.8**, against 28.0 for the untuned base model and **41.6** for Meta's
+NLLB-200 3.3B, which shipped instead. (chrF is a 0–100 character-overlap score against a human
+translation — higher is better, and this one ignores tone marks.) The shipped model **passes** the
+speed gate it was chosen on: 0.84s Yoruba→English and 1.35s English→Yoruba at p95 (95% of
+requests finish faster than this) against a 3s limit. And a blind reader judged **68 of 100
+sentences** fine, against Google's **89** on the same sentences — Google is better, so the app
+says so on its face instead of pretending the gap isn't there.
+
+Because NLLB-200 is licensed for non-commercial use only, the translation tool ships free and
+non-commercial, and the licence is stated on the app rather than assumed.
 
 4.12s p95 latency on a single T4, a $400 hard compute ceiling ($149.95 spent so far), and a
 public decision log.
 
-→ [`github.com/donne4real/aso-oke`](https://github.com/donne4real/aso-oke) · [model adapter](https://huggingface.co/donne4real/aso-oke-madlad-lora) · ships 13 Dec 2026
+→ [`github.com/donne4real/aso-oke`](https://github.com/donne4real/aso-oke) · [retired adapter](https://huggingface.co/donne4real/aso-oke-madlad-lora) (kept as the record) · ships 13 Dec 2026
 
 ---
 
