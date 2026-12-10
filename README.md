@@ -88,12 +88,11 @@ public decision log.
 | **Powerball Predictor** | Looks through 296 past lottery draws for patterns — hot numbers, 'due' numbers and pairs | [powerball.leyesapps.com](https://powerball.leyesapps.com) |
 | **Exam Prep NG** | WAEC / NECO / JAMB practice questions across 12 subjects, checked automatically before every publish | [donne4real.github.io/exam-prep-ng](https://donne4real.github.io/exam-prep-ng/) |
 | **PocketOffice** | Writer, Calc, Impress, text editor and PDF tools in a browser | [donne4real.github.io/PocketOffice](https://donne4real.github.io/PocketOffice/) |
-| **Daily Plan Cockpit** | Daily and weekly plan for deadlines and routines — one file drives it, checkmarks are saved on your device | [plan.leyesapps.com](https://plan.leyesapps.com) |
 | **Vocabulary App** | Vocabulary practice on a schedule that makes words stick | [vocab.leyesapps.com](https://vocab.leyesapps.com) |
 | **Bible Verse Detector** | Identifies and displays Bible verses from images and text | [verses.leyesapps.com](https://verses.leyesapps.com) |
 | **Sermon Listener** | Live sermon transcription, automatic Bible verse detection & AI summaries | [sermons.leyesapps.com](https://sermons.leyesapps.com) |
 | **Nia The Investigator** | Interactive investigation experience | [nia.leyesapps.com](https://nia.leyesapps.com) |
-| **Catalyst Radar** | Reads the day's financial news and SEC filings for the S&P 100, works out what happened and which company it affects, then measures whether the stocks it flagged really moved — and publishes the result even when the result is a null | [radar.leyesapps.com](https://radar.leyesapps.com) |
+| **Catalyst Radar** | Scans US SEC EDGAR filings (8-K, Form 4 insider buys, 13D), primary wires, and S&P 100/400 news into plain-English Buy/Wait/Avoid setups, Stage-2 Gemini briefs, a browser-private Position Sizer, a live paper-trade ledger, and a 22-year walk-forward backtest (including a published 1-day null) | [radar.leyesapps.com](https://radar.leyesapps.com) |
 
 ---
 
@@ -105,7 +104,7 @@ public decision log.
 | [DataInsight](https://github.com/donne4real/datainsight) | Offline local-LLM data analyst — 100% on-device, no API key |
 | [Exam Prep NG](https://github.com/donne4real/exam-prep-ng) | Scripted curriculum pipeline generating question banks at scale |
 | [MarketSage Unified](https://github.com/donne4real/MarketSage-Unified) | Consolidated 45-model multi-asset investing workbench with SEC EDGAR & multi-LLM synthesis |
-| [Catalyst Radar](https://github.com/donne4real/catalyst-radar) | News & SEC filings event system with a published backtest against four baselines, and a null result published as one |
+| [Catalyst Radar](https://github.com/donne4real/catalyst-radar) | Market-wide US SEC firehose & primary-wire catalyst scanner with Stage-2 Gemini briefs, live paper-trade ledger, and 22-year backtest (5-day selective edge + published 1-day null) |
 
 ## 🛠 Engineering work
 
@@ -113,7 +112,7 @@ public decision log.
 [NGX Tracker](https://github.com/donne4real/ngx-tracker) · [Naija News Digest](https://github.com/donne4real/naija-news) ·
 [PocketOffice](https://github.com/donne4real/PocketOffice) · [Powerball Predictor](https://github.com/donne4real/powerball-predictor) ·
 [Vocabulary App](https://github.com/donne4real/vocabulary_app) · [Sermon Listener](https://github.com/donne4real/sermon-listener) ·
-[Daily Plan Cockpit](https://github.com/donne4real/daily-plan) · [Catalyst Radar](https://github.com/donne4real/catalyst-radar)
+[Catalyst Radar](https://github.com/donne4real/catalyst-radar)
 
 ---
 
@@ -121,7 +120,7 @@ public decision log.
 
 **AI/ML** — Python · PyTorch · PEFT/LoRA · Hugging Face · Transformers · Gradio · FastAPI · Flask · W&B
 **Frontend** — React · TypeScript · Tailwind · Cloudflare Workers · JavaScript · PWA
-**Data/Infra** — GitHub Actions · Cloudflare Pages · Cloudflare D1 · R/Shiny · Databricks · SQL
+**Data/Infra** — GitHub Actions · Cloudflare Pages · Cloudflare D1 · R/Shiny · SQL
 
 ---
 
